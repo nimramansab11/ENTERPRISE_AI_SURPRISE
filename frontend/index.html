@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enterprise AI Support</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <div>
+                <h2>Nova Support</h2>
+                <span>ENTERPRISE AI</span>
+            </div>
+        </div>
+
+        <button class="new-chat-btn" id="newChatBtn">
+            <span>＋</span> New Conversation
+        </button>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <div class="nav-item active">
+            <span>▤</span> AI Assistant
+        </div>
+
+        <div class="nav-item">
+            <span>◷</span> Recent Conversations
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div class="help-icon">✧</div>
+                <h3>Need assistance?</h3>
+                <p>Our AI assistant is available to help you.</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">N</div>
+                <div class="profile-info">
+                    <strong>Customer</strong>
+                    <span>Free Account</span>
+                </div>
+                <span class="profile-menu">•••</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">Workspace / <strong>AI Assistant</strong></div>
+                <h3>Customer Support</h3>
+            </div>
+
+            <div class="topbar-right">
+                <div class="status">
+                    <span class="online-dot"></span>
+                    AI Online
+                </div>
+
+                <button class="clear-btn" id="clearBtn">
+                    Clear Chat
+                </button>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome-screen" id="welcomeScreen">
+
+                <div class="welcome-icon">✦</div>
+
+                <span class="welcome-tag">YOUR AI SUPPORT PARTNER</span>
+
+                <h1>How can we help<br>you today?</h1>
+
+                <p>
+                    Welcome to Nova Support. Ask me anything
+                    and I'll help you find the right solution.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion-card"
+                        data-message="How can I track my order?">
+                        <span class="suggestion-icon">📦</span>
+                        <strong>Track my order</strong>
+                        <small>Get help with order tracking</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-message="How can I contact customer support?">
+                        <span class="suggestion-icon">💬</span>
+                        <strong>Contact support</strong>
+                        <small>Get customer assistance</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-message="I need help with a payment issue.">
+                        <span class="suggestion-icon">💳</span>
+                        <strong>Payment assistance</strong>
+                        <small>Resolve payment questions</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-message="What services do you provide?">
+                        <span class="suggestion-icon">✨</span>
+                        <strong>Our services</strong>
+                        <small>Explore available services</small>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="messages" id="messages"></div>
+
+        </section>
+
+        <!-- Input Area -->
+        <footer class="chat-footer">
+
+            <div class="input-wrapper">
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Ask anything... I'm here to help."
+                    rows="1"
+                    maxlength="4000"
+                ></textarea>
+
+                <button id="sendBtn" class="send-btn" aria-label="Send message">
+                    ↑
+                </button>
+
+            </div>
+
+            <div class="input-footer">
+                <span>✦ Powered by Enterprise AI</span>
+                <span>AI can make mistakes. Verify important information.</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
